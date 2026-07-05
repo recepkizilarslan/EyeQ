@@ -14,19 +14,19 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "vue": "^3.5.34",
+    "vue": "^3.5.39",
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.39.0",
+    "@cloudflare/vite-plugin": "^1.43.0",
     "@eslint/js": "^9.20.0",
     "@vitejs/plugin-vue": "^6.0.6",
-    "eslint": "^10.4.1",
+    "eslint": "^10.6.0",
     "eslint-config-prettier": "^10.0.1",
-    "eslint-plugin-vue": "^10.9.1",
-    "globals": "^17.6.0",
-    "prettier": "^3.4.2",
-    "vite": "^8.0.12",
+    "eslint-plugin-vue": "^10.9.2",
+    "globals": "^17.7.0",
+    "prettier": "^3.9.4",
+    "vite": "^8.1.3",
     "wrangler": "^4.95.0"
   }
 }
